@@ -1,0 +1,7 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Add any global page transitions or layout helpers here if needed */

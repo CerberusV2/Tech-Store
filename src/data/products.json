@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "NVIDIA GeForce RTX 4080",
+        "category": "GPU",
+        "price": 1199.99,
+        "image": "/images/gpu_rtx_4080.png",
+        "description": "High-performance graphics card for 4K gaming and AI workflows."
+    },
+    {
+        "id": 2,
+        "name": "AMD Ryzen 9 7950X",
+        "category": "CPU",
+        "price": 699.00,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Ryzen+9",
+        "description": "16-core, 32-thread desktop processor for enthusiast gaming."
+    },
+    {
+        "id": 3,
+        "name": "Samsung 990 PRO 2TB NVMe",
+        "category": "Storage",
+        "price": 189.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=SSD+2TB",
+        "description": "Blazing fast PCIe 4.0 NVMe SSD with heatsink."
+    },
+    {
+        "id": 4,
+        "name": "Corsair Vengeance DDR5 32GB",
+        "category": "Memory",
+        "price": 129.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=DDR5+RAM",
+        "description": "High-performance DDR5 RAM running at 6000MHz."
+    },
+    {
+        "id": 5,
+        "name": "Precision Screwdriver Set (64-in-1)",
+        "category": "Tools",
+        "price": 29.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Screwdriver+Set",
+        "description": "Essential toolkit for PC building, laptop repair, and electronics."
+    },
+    {
+        "id": 6,
+        "name": "Premium Thermal Paste 4g",
+        "category": "Tools",
+        "price": 12.50,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Thermal+Paste",
+        "description": "High conductivity thermal compound for CPUs and GPUs."
+    },
+    {
+        "id": 7,
+        "name": "Monitor Cleaning Kit",
+        "category": "Accessories",
+        "price": 15.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Cleaning+Kit",
+        "description": "Anti-static screen cleaner with microfiber cloth for creative pros."
+    },
+    {
+        "id": 8,
+        "name": "Mechanical Key Switch Puller",
+        "category": "Tools",
+        "price": 8.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Key+Puller",
+        "description": "Stainless steel tool for removing mechanical switches safely."
+    },
+    {
+        "id": 9,
+        "name": "Cable Management Velcro Ties",
+        "category": "Accessories",
+        "price": 9.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Cable+Ties",
+        "description": "Keep your PC build clean and organized with reusable ties."
+    },
+    {
+        "id": 10,
+        "name": "ASUS ROG Strix B650-A",
+        "category": "Motherboard",
+        "price": 279.99,
+        "image": "https://placehold.co/400x300/1a1a1a/fff?text=Motherboard",
+        "description": "Gaming motherboard with WiFi 6E and robust power delivery."
+    }
+]
